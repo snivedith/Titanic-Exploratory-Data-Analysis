@@ -1,0 +1,61 @@
+
+TITANIC EDA - KEY FINDINGS
+=========================
+
+Dataset Overview
+----------------
+Total passengers: 891
+Total original features: 12
+Overall survival rate: 38.38%
+Duplicate records: 0
+
+Missing Data
+------------
+Age: 177
+Cabin: 687
+Embarked: 2
+
+Survival by Gender
+------------------
+Sex
+female    74.20
+male      18.89
+
+Survival by Passenger Class
+---------------------------
+Pclass
+1    62.96
+2    47.28
+3    24.24
+
+Survival by Embarkation Port
+----------------------------
+Embarked
+C    55.36
+Q    38.96
+S    33.70
+
+Numerical Feature Skewness
+--------------------------
+Age      0.389
+Fare     4.787
+SibSp    3.695
+Parch    2.749
+
+Key Observations
+----------------
+1. Female passengers had a higher observed survival rate.
+2. First-class passengers had the highest survival rate
+   among passenger classes.
+3. Fare distribution is positively skewed.
+4. Boxplots reveal extreme values in several features.
+5. Cabin contains substantial missing information.
+6. Passenger class and fare show associations with survival.
+7. Family size may provide useful predictive information.
+
+Limitations
+-----------
+Correlation does not imply causation.
+Missing data may affect the observed relationships.
+Small subgroup sizes can produce unstable survival rates.
+Outliers are retained to preserve original data patterns.
